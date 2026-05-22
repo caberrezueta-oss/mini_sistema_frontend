@@ -1,0 +1,51 @@
+/* Modo claro (por defecto) */
+body.light-mode {
+  background-color: #f0f2f5;
+  color: #000000;
+}
+
+/* Modo oscuro */
+body.dark-mode {
+  background-color: #141414;
+  color: #ffffff;
+}
+
+/* Forzar textos blancos en modo oscuro para componentes Ant Design */
+body.dark-mode .ant-typography,
+body.dark-mode .ant-list-item,
+body.dark-mode .ant-statistic-content,
+body.dark-mode .ant-statistic-title,
+body.dark-mode .ant-card-head-title,
+body.dark-mode .ant-card-body,
+body.dark-mode .ant-menu-item,
+body.dark-mode .ant-menu-item a,
+body.dark-mode .ant-btn-link,
+body.dark-mode .ant-btn-link span,
+body.dark-mode .ant-tag,
+body.dark-mode .ant-input,
+body.dark-mode .ant-input-affix-wrapper,
+body.dark-mode .ant-select-selector,
+body.dark-mode .ant-select-selection-item,
+body.dark-mode .ant-modal-title,
+body.dark-mode .ant-modal-content,
+body.dark-mode .ant-form-item-label > label,
+body.dark-mode .ant-statistic-content span {
+  color: white !important;
+}
+
+/* Fondos oscuros */
+body.dark-mode .ant-card,
+body.dark-mode .ant-list,
+body.dark-mode .ant-menu,
+body.dark-mode .ant-modal-content,
+body.dark-mode .ant-input,
+body.dark-mode .ant-input-affix-wrapper,
+body.dark-mode .ant-select-selector {
+  background-color: #1f1f1f !important;
+  border-color: #444 !important;
+}
+
+body.dark-mode .ant-btn-primary {
+  background-color: #177ddc !important;
+  color: white !important;
+}
