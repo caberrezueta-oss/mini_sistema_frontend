@@ -19,7 +19,6 @@ const TaskForm = ({ onAddTask }: TaskFormProps) => {
     }
     setError('');
     const tareaNueva = {
-      id: Date.now(),
       title: nombreTarea,
       priority: nivelPrioridad,
       completed: false,
